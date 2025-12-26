@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta-width device-width">
+    <title>HYROX Event</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        max-width: 900px;
+        background: white;
+        margin: 40px auto;
+        padding: 20px;
+        border-radius: 12px;
+        display: flex;
+        gap: 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .left {
+        width: 40%;
+      }
+
+      .left img {
+        width: 100%;
+        border-radius: 12px;
+        transition: 0.3s ease;
+      }
+
+      .left img:hover {
+        transform: scale(1.06);
+      }
+      .details {
+        margin-top: 15px;
+        font-size: 1rem;
+      }
+
+      .label {
+        font-weight: bold;
+      }
+
+      .right {
+        width: 60%;
+      }
+
+      h1 {
+        margin-top: 0;
+        font-size: 2rem;
+        color: #222;
+        transition: 0.3s ease;
+      }
+
+      h1:hover {
+        transform: scale(1.07);
+        color: #0077ff;
+      }
+
+      .register-btn {
+        padding: 12px 20px;
+        margin-top: 20px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background: #007bff;
+        color: white;
+        transition: 0.3s ease;
+      }
+
+      .register-btn:hover {
+        background: #062241;
+        transform: scale(1.15);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="left">
+        <img
+          src="https://imgs.search.brave.com/wOP6adjhr5QEu5ME6I7d1hhoZBW2o5c1Zq8AO5fNCrc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYXJh/bGVpbmEuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDI1LzA1/L2h5cm94LW1zci0x/MDI0eDY4My5qcGc"
+          alt="HYROX Event Image"
+        />
+
+        <div class="details">
+          <span class="label">Venue:</span> Ahmedabad Sports Arena
+        </div>
+        <div class="details">
+          <span class="label">Date:</span> 15 December 2025
+        </div>
+        <div class="details">
+          <span class="label">Time:</span> 9:00 AM – 3:00 PM
+        </div>
+      </div>
+      <div class="right">
+        <h1>HYROX Fitness Challenge</h1>
+        <p>
+          HYROX is a global fitness race that tests strength, endurance, and
+          pure willpower. Athletes run, push, pull, carry, row, ski, and grind
+          through challenging workout stations. Whether you're a beginner trying
+          to prove your grit or a seasoned athlete chasing a new PR, HYROX gives
+          you a competition-style adrenaline rush like no other.
+        </p>
+        <button
+          class="register-btn"
+          onclick="window.location.href='register.html'"
+        >
+          Register Now
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
